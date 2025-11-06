@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortchut" href="img/buscar.png">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Trabajo Pedagógico</title>
+</head>
+<body>
+
+ 
+
+<!----Titulo---->
+
+  <nav id="menu">
+ <ul>
+<li class="menuprincipal"><a href="#contenido">Articulo1</a></li>
+<li class="menuprincipal"><a href="pagina23.html">Articulo2</a></li>
+<li class="menuprincipal"><a href="pagina24.html">Articulo3</a></li>
+<li class="menuprincipal"><a href="pagina25.html">Articulo4</a></li>
+
+ <!-----Informacion del menu----->
+
+  </ul>
+  </nav>
+
+  <br>
+
+  <div class="slideshow-container">
+
+          <div class="mySlides fade">
+            <div class="numbertext">1 / 3</div>
+            <img src="IMG/grupal.jpg" style="width: 100%;" style="height: 30%;" >
+            <div class="text">Imagen 1</div>
+          </div>
+
+          <div class="mySlides fade">
+            <div class="numbertext">2 / 3</div>
+            <img src="IMG/ultimo 7.jpeg" style="width:100%">
+            <div class="text">Imagen 2</div>
+          </div>
+
+          <div class="mySlides fade">
+            <div class="numbertext">3 / 3</div>
+            <img src="IMG/foto1" style="width: 100%">
+            <div class="text">Imagen 3</div>
+          </div>
+
+          <a class="prev" onclick="plusSlides(-1)">❮</a>
+          <a class="next" onclick="plusSlides(1)">❯</a>
+
+          </div>
+          <br>
+
+          <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span> 
+            <span class="dot" onclick="currentSlide(2)"></span> 
+            <span class="dot" onclick="currentSlide(3)"></span> 
+          </div>
+        </div>
+         </br>
+          <!-----Codigo slider--->
+
+
+<main class="contenido" id="contenido">
+<div class="izquierda"> 
+  <h1>Juega, Piensa y Aprende</h1>
+</div>
+<div class="centro"> 
+  <p> Somos estudiantes comprometidos con la innovación educativa y desarrollamos un proyecto para grado segundo del Colegio Luis Orjuela que integra Educación Física y Matemáticas de forma lúdica y significativa.</p>
+</div>
+<div class="derecha"> 
+</div>
+</main>
+
+<!-- Pie de página institucional -->
+  <footer>
+    <div class="info-footer">
+      <p>Carrera 9 #7-43, Zipaquirá 250252 · 05 km</p>
+      <p>Tel: +57 316 6060607</p>
+      <p>Colegio del Rosario Zipaquirá</p>
+    </div>
+    <div class="copy">
+      <p>&copy; 2025 Proyecto Pedagógico de Aula — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+
+<!-------Contenedores------>
+
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+<!-----CODIGO SLIDER----->
+
+</body>
+</html>
+
+</body>
+</html>
